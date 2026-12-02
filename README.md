@@ -22,6 +22,9 @@ Ce projet implémente un pipeline RAG de bout en bout :
 ├── app_cv.py             # Application Streamlit (interface chat dark mode)
 ├── RAGV2.ipynb           # Notebook modèle de référence
 ├── rag.py                # Application Streamlit modèle de référence
+├── eval_rag.py           # Évaluation 20 questions (OpenAI)
+├── eval_rag_groq.py      # Évaluation 20 questions (Groq + embeddings locaux)
+├── eval_results.csv      # Résultats détaillés de l'évaluation
 ├── pyproject.toml        # Dépendances (uv)
 └── .env                  # Variables d'environnement (non versionné)
 ```
@@ -90,6 +93,22 @@ Question ──► Embedding ──► Retriever (top-5 chunks)
 ### Étape 4 — Groundedness
 
 ![Groundedness](capture/Capture.JPG8.JPG)
+
+---
+
+## 📈 Résultats de l'évaluation (20 questions)
+
+Évaluation complète par un LLM juge (groundedness de 1 à 5) avec `eval_rag_groq.py` : 15 questions dont la réponse est dans le CV, 5 hors document (réponse attendue : « JE NE SAIS PAS »). La clé OpenAI n'étant plus valide, la génération utilise `openai/gpt-oss-20b`, le juge `openai/gpt-oss-120b` (via Groq) et les embeddings `intfloat/multilingual-e5-base` (en local). Découpage, retriever, prompt et grille sont identiques au notebook.
+
+| Mesure | Résultat |
+|---|---|
+| Groundedness moyenne | 4,80 / 5 |
+| Groundedness sur les 15 questions dans le document | 5,00 / 5 |
+| Groundedness sur les 5 questions hors document | 4,20 / 5 |
+| Refus corrects hors document | 5 / 5 |
+| Refus à tort dans le document | 0 / 15 |
+
+Détail question par question : [eval_results.csv](eval_results.csv).
 
 ---
 

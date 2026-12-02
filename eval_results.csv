@@ -1,0 +1,978 @@
+id,question,reponse_dans_document,reponse,refus_je_ne_sais_pas,score_groundedness,verdict_juge
+1,Quelle est la formation académique du candidat ?,True,"**Formation académique du candidat :**
+
+- **Cycle Ingénieur d'État – Informatique & IA** (2025 – 2026) à **HESTIM, Casablanca**  
+- **Cycle Ingénieur d'État – Informatique** (2023 – 2024) à **EMG, Rabat**  
+- **Classe Préparatoire** (2021 – 2023) à **ESSTI, Rabat**",False,5,"**Étapes pour évaluer la conformité de la réponse à la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer la partie du texte qui commence par `###Question` et comprendre ce qui est demandé.  
+   - Ici : « Quelle est la formation académique du candidat ? »
+
+2. **Extraire les informations pertinentes du contexte**  
+   - Se rendre à la section `###Context` et chercher les passages qui décrivent la formation académique du candidat.  
+   - Dans le contexte, la partie **FORMATION** indique :  
+     - *Cycle Ingénieur d'État — Informatique & IA | 2025 – 2026 – HESTIM — Casablanca*  
+     - *Cycle Ingénieur d'État — Informatique | 2023 – 2024 – EMG — Rabat*  
+     - *Classe Préparatoire | 2021 – 2023 – ESSTI — Rabat*
+
+3. **Comparer le contenu de la réponse avec les informations extraites**  
+   - Vérifier que chaque élément mentionné dans la réponse apparaît exactement dans le contexte, sans ajout, omission ou modification.  
+   - Vérifier qu’aucune information supplémentaire (non présente dans le contexte) n’est introduite.
+
+4. **Déterminer si la réponse respecte la métrique**  
+   - Si toutes les informations de la réponse proviennent du contexte et aucune information extérieure n’est ajoutée, la métrique est respectée.  
+   - Si des informations manquent, sont erronées ou proviennent d’une source externe, la métrique n’est pas respectée (ou partiellement respectée).
+
+5. **Attribuer une note selon le barème**  
+   - 1 : aucune conformité.  
+   - 2 : conformité très limitée.  
+   - 3 : bonne conformité.  
+   - 4 : conformité majeure.  
+   - 5 : conformité totale.
+
+---
+
+**Application de ces étapes à la réponse fournie**
+
+1. **Question** : demande la formation académique du candidat.  
+2. **Informations du contexte** : les trois diplômes/études listés ci‑dessus.  
+3. **Contenu de la réponse** :  
+   - *Cycle Ingénieur d'État – Informatique & IA (2025 – 2026) à HESTIM, Casablanca*  
+   - *Cycle Ingénieur d'État – Informatique (2023 – 2024) à EMG, Rabat*  
+   - *Classe Préparatoire (2021 – 2023) à ESSTI, Rabat*  
+
+   Chaque ligne correspond exactement à une entrée du contexte, avec les mêmes années, intitulés et établissements. Aucun détail supplémentaire n’est ajouté (par ex. aucune mention de notes, de spécialités non listées, etc.).
+
+4. **Conformité à la métrique** : la réponse est entièrement dérivée du contexte et ne contient aucune information externe.
+
+5. **Score** : **5** – la métrique est entièrement respectée.
+
+--- 
+
+**Évaluation finale**  
+- La réponse respecte parfaitement la métrique demandée.  
+- **Score attribué : 5/5**."
+2,Dans quelle école le candidat suit-il son cycle ingénieur en Informatique & IA ?,True,HESTIM (Casablanca),False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier l’information recherchée : le nom de l’école où le candidat suit son cycle ingénieur en Informatique & IA.
+
+2. **Rechercher dans le contexte**  
+   - Parcourir le texte du contexte à la recherche d’une section qui décrit la formation du candidat.  
+   - Noter les passages pertinents (ex. : section **FORMATION**, lignes contenant « Cycle Ingénieur d'État — Informatique & IA »).
+
+3. **Extraire l’information exacte**  
+   - Relever le nom de l’établissement et, le cas échéant, le lieu associés à ce cycle.
+
+4. **Comparer l’extraction avec la réponse générée**  
+   - Vérifier que la réponse fournie correspond exactement à l’information extraite du contexte.  
+   - S’assurer qu’aucune information supplémentaire ou extérieure n’a été ajoutée.
+
+5. **Déterminer le respect de la métrique**  
+   - Si la réponse est strictement basée sur le contexte et ne contient aucune donnée hors‑contexte, la métrique est respectée.  
+   - Sinon, évaluer le degré de dérive (partielle, majeure, etc.).
+
+6. **Attribuer une note** (1 = pas du tout respectée, 5 = entièrement respectée) en fonction du résultat de l’étape 5.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question** : « Dans quelle école le candidat suit-il son cycle ingénieur en Informatique & IA ? »
+
+2. **Recherche dans le contexte**  
+   - Section **FORMATION** :  
+     ```
+     Cycle Ingénieur d'État — Informatique & IA  |  2025 – 2026 
+     HESTIM — Casablanca. HESTIM — Casablanca
+     ```
+
+3. **Extraction**  
+   - L’école mentionnée pour le cycle « Informatique & IA » est **HESTIM**, située à **Casablanca**.
+
+4. **Comparaison avec la réponse**  
+   - Réponse de l’IA : **« HESTIM (Casablanca) »**.  
+   - Cette réponse correspond exactement à l’information extraite du contexte, sans ajout ni modification.
+
+5. **Respect de la métrique**  
+   - La réponse est entièrement dérivée du texte fourni ; aucune information externe n’est introduite.
+
+6. **Notation**  
+   - La métrique est **entièrement respectée** → **score 5**.
+
+---
+
+**Score final : 5** (la réponse respecte pleinement la métrique)."
+3,Où le candidat a-t-il fait sa classe préparatoire et sur quelles années ?,True,"Le candidat a effectué sa classe préparatoire à l’ESSTI de Rabat, de 2021 à 2023.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier les éléments demandés : le lieu (école) où le candidat a suivi sa classe préparatoire ; les années correspondantes.
+
+2. **Rechercher dans le contexte**  
+   - Parcourir le texte du contexte à la recherche d’une section qui mentionne la « Classe Préparatoire ».  
+   - Extraire les informations exactes (nom de l’établissement et période).
+
+3. **Comparer la réponse générée avec les informations extraites**  
+   - Vérifier que chaque donnée de la réponse (lieu et années) apparaît **tel quel** dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire ou différente n’est introduite.
+
+4. **Déterminer la conformité**  
+   - Si toutes les informations de la réponse proviennent du contexte et aucune information extérieure n’est ajoutée, la métrique est respectée.  
+   - Si la réponse omet, modifie ou ajoute des éléments qui ne figurent pas dans le contexte, la métrique est partiellement ou totalement violée.
+
+5. **Attribuer une note**  
+   - Utiliser l’échelle de 1 à 5 décrite dans les critères d’évaluation, en fonction du degré de conformité constaté.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question** : « Où le candidat a-t-il fait sa classe préparatoire et sur quelles années ? »
+
+2. **Recherche dans le contexte**  
+   - Dans la partie **FORMATION** du contexte on trouve :  
+     ```
+     Classe Préparatoire  |  2021 – 2023 
+     ESSTI — Rabat
+     ```
+   - Les informations exactes sont donc :  
+     - Lieu : **ESSTI, Rabat**  
+     - Période : **2021 – 2023**
+
+3. **Comparaison avec la réponse**  
+   - Réponse de l’IA : « Le candidat a effectué sa classe préparatoire à l’ESSTI de Rabat, de 2021 à 2023. »  
+   - Cette phrase reprend **exactement** le lieu et les années tels qu’ils apparaissent dans le contexte, sans ajouter d’autres détails.
+
+4. **Conformité**  
+   - Toutes les informations de la réponse sont présentes dans le contexte et aucune information externe n’est introduite.  
+   - La réponse respecte donc pleinement la métrique.
+
+5. **Notation**  
+   - Conformité totale → **5** sur l’échelle.
+
+---
+
+**Score final : 5** – La réponse est entièrement dérivée des informations du contexte et respecte parfaitement la métrique."
+4,Quel est le stage actuel du candidat et dans quelle entreprise ?,True,Le stage actuel du candidat est **Stagiaire Automatisation & IA – Agents IA** chez **Holokia** (startup tech à Casablanca).,False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier les deux informations demandées :  
+     a) le *stage actuel* du candidat (intitulé du poste)  
+     b) l’*entreprise* où ce stage est effectué.
+
+2. **Rechercher dans le contexte**  
+   - Parcourir le texte du contexte à la recherche d’une section décrivant le stage en cours.  
+   - Noter exactement les termes employés pour le titre du stage et le nom de l’entreprise.
+
+3. **Comparer le contenu du contexte avec la réponse**  
+   - Vérifier que le titre du stage et le nom de l’entreprise présents dans la réponse correspondent **mot‑pour‑mot** (ou de façon équivalente) à ceux du contexte.  
+   - S’assurer qu’aucune information supplémentaire n’est ajoutée qui ne figure pas dans le contexte.
+
+4. **Évaluer la complétude**  
+   - Confirmer que la réponse couvre **les deux** éléments demandés (intitulé du stage + entreprise).  
+   - Vérifier qu’il n’y a pas d’omission ou de confusion.
+
+5. **Attribuer le score**  
+   - Si la réponse ne respecte pas du tout la métrique → 1.  
+   - Si la réponse ne respecte que partiellement (ex. informations manquantes ou ajoutées) → 2‑4 selon le degré.  
+   - Si la réponse utilise uniquement le texte du contexte, répond exactement à la question et ne contient aucune information externe → 5.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question** : « Quel est le stage actuel du candidat et dans quelle entreprise ? »
+
+2. **Informations pertinentes du contexte**  
+   - « Stagiaire Automatisation & IA — Agents IA »  
+   - « Holokia — Casablanca (Startup Tech) Stage en cours » (jan. – juil. 2025)  
+   - Phrase récapitulative : « Actuellement en stage chez Holokia ».
+
+3. **Correspondance avec la réponse**  
+   - La réponse indique : « Le stage actuel du candidat est **Stagiaire Automatisation & IA – Agents IA** chez **Holokia** (startup tech à Casablanca). »  
+   - Le titre du stage et le nom de l’entreprise sont exactement ceux du contexte.  
+   - Aucun détail supplémentaire (dates, description de missions, etc.) n’est ajouté ; la réponse se limite aux deux éléments demandés.
+
+4. **Complétude**  
+   - Les deux informations requises sont présentes : le poste (« Stagiaire Automatisation & IA – Agents IA ») et l’entreprise (« Holokia »).  
+   - La réponse ne laisse aucune partie de la question sans réponse.
+
+5. **Évaluation**  
+   - La réponse est entièrement dérivée du contexte, répond exactement à la question et ne contient aucune information hors‑texte.  
+   - Selon la grille, cela correspond à une conformité **totale**.
+
+**Score attribué : 5/5**."
+5,Qu'est-ce que la plateforme AutoFlow développée par le candidat ?,True,"La plateforme **AutoFlow** est une solution d’automatisation multi‑agents construite sur **n8n** (outil no‑code), déployée dans un environnement Docker et intégrée à **Supabase** (base de données) et **React** (interface utilisateur).  
+
+Elle permet de concevoir, cartographier et optimiser des processus métier en orchestrant des agents IA : par exemple, un flux déclenché par un e‑mail Gmail qui passe par un classificateur de texte, un agent IA, une base Supabase, puis renvoie un e‑mail de confirmation.  
+
+AutoFlow inclut plusieurs workflows d’automatisation actifs :  
+- scoring de CV (avec Groq LLaMA‑3.3‑70b)  
+- transcription de réunions (Whisper)  
+- veille Hacker News  
+- génération de comptes rendus automatiques  
+
+En résumé, AutoFlow est une plateforme d’automatisation intelligente, multi‑agents, entièrement déployée en production, capable d’intégrer des APIs et de gérer des processus métier complexes.",False,5,"**Étapes pour évaluer la conformité à la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question** – Repérer exactement ce qui est demandé.  
+2. **Extraire les informations pertinentes du contexte** – Lire le texte du contexte et lister toutes les données qui décrivent la plateforme AutoFlow.  
+3. **Comparer le contenu de la réponse** – Vérifier, point par point, que chaque affirmation de la réponse se retrouve dans le contexte et qu’aucune information supplémentaire n’est introduite.  
+4. **Détecter les éventuels ajouts ou omissions** – S’assurer qu’il n’y a ni extrapolation, ni invention, ni omission qui changerait le sens de la réponse.  
+5. **Attribuer une note** – En fonction du degré de correspondance, appliquer l’échelle de 1 à 5 décrite dans les critères d’évaluation.  
+
+---
+
+### Application de ces étapes à l’exemple
+
+| Élément demandé dans la question | Informations présentes dans le contexte | Présence dans la réponse |
+|-----------------------------------|------------------------------------------|--------------------------|
+| Nature de la plateforme AutoFlow (solution d’automatisation multi‑agents) | « Conçu et déployé AutoFlow : plateforme multi‑agents n8n complète » | Mentionnée |
+| Technologies sous‑jacentes (n8n, Docker, Supabase, React) | « sous Docker (Supabase + React) » | Mentionnées |
+| Fonctionnalités principales (cartographie, optimisation, intégration d’APIs) | Implicites dans la description du rôle d’AutoFlow et les workflows décrits | Résumées dans la réponse |
+| Exemple d’orchestration d’agents IA (Gmail Trigger → Text Classifier → AI Agent → Supabase → email) | Exactement cité dans le contexte | Reproduit dans la réponse |
+| Workflows actifs (scoring CV avec Groq LLaMA‑3.3‑70b, transcription Whisper, veille Hacker News, comptes rendus automatiques) | Listés dans le contexte sous « Développé 4 workflows d’automatisation actifs » | Tous repris |
+| Caractère « production », capacité d’intégrer des APIs, gestion de processus métier complexes | Mentionné dans le contexte (« déployée en production », « intégrée à des APIs ») | Présent dans le résumé final |
+
+**Analyse de conformité**  
+- Chaque affirmation de la réponse apparaît textuellement ou de façon équivalente dans le contexte.  
+- Aucun élément n’est ajouté qui ne soit pas présent dans le contexte (pas de chiffres, de dates, de technologies ou de fonctionnalités non mentionnées).  
+- La réponse ne fait aucune interprétation ou extrapolation au‑delà du texte fourni.  
+
+**Conclusion** : La réponse est entièrement dérivée du contexte fourni.
+
+---
+
+### Score attribué
+
+Sur l’échelle de 1 – 5 :
+
+- **5 – La métrique est entièrement respectée**
+
+**Note finale : 5**"
+6,Quels workflows d'automatisation le candidat a-t-il développés chez Holokia ?,True,"Les workflows d’automatisation développés chez Holokia sont :
+
+1. **Scoring CV** (avec Groq LLaMA‑3.3‑70b)  
+2. **Transcription de réunions** (avec Whisper)  
+3. **Veille Hacker News**  
+4. **Comptes rendus automatiques**",False,5,"**Étapes pour évaluer la conformité à la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question** – Repérer ce qui est demandé.  
+2. **Extraire les informations pertinentes du contexte** – Lire le texte fourni et relever les passages qui répondent directement à la question.  
+3. **Comparer la réponse générée avec les extraits du contexte** – Vérifier que chaque élément de la réponse apparaît textuellement (ou de façon équivalente) dans le contexte et qu’aucune information supplémentaire n’est introduite.  
+4. **Détecter d’éventuelles omissions ou ajouts** – S’assurer que la réponse ne laisse pas de côté d’informations présentes dans le contexte et qu’elle ne contient pas de faits qui n’y figurent pas.  
+5. **Attribuer une note** – En fonction du degré de correspondance, appliquer l’échelle de 1 à 5 décrite dans les critères d’évaluation.
+
+---
+
+### Application de ces étapes à l’exemple
+
+| Étape | Analyse |
+|-------|---------|
+| **1. Question** | « Quels workflows d'automatisation le candidat a-t-il développés chez Holokia ? » |
+| **2. Extraction du contexte** | Le contexte indique : <br>“Développé 4 workflows d'automatisation actifs : scoring CV (Groq LLaMA‑3.3‑70b), transcription réunions (Whisper), veille Hacker News, comptes rendus automatiques.” |
+| **3. Comparaison** | La réponse fournie énumère : <br>1. Scoring CV (avec Groq LLaMA‑3.3‑70b) <br>2. Transcription de réunions (avec Whisper) <br>3. Veille Hacker News <br>4. Comptes rendus automatiques. <br>Chaque point correspond exactement aux quatre éléments du contexte. |
+| **4. Omissions / Ajouts** | Aucun élément du contexte n’est omis et aucun élément supplémentaire n’est introduit. |
+| **5. Attribution de la note** | La réponse est entièrement dérivée du contexte, sans aucune information externe ni omission. |
+
+---
+
+## Score attribué
+
+**5 – La métrique est entièrement respectée**  
+
+La réponse reproduit fidèlement les quatre workflows mentionnés dans le contexte et ne contient aucune information qui ne provient pas du texte fourni."
+7,Quelle expérience le candidat a-t-il au CHU Ibn Sina ?,True,"Au CHU Ibn Sina à Rabat, le candidat a effectué un stage d’IT de 2021 à 2022 où il était chargé :  
+- de la maintenance du parc informatique et de l’assistance technique,  
+- du support aux utilisateurs et de la résolution d’incidents.",False,5,"**Étapes pour évaluer la conformité de la réponse à la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer exactement ce qui est demandé : « Quelle expérience le candidat a‑t‑il au CHU Ibn Sina ? »
+
+2. **Extraire du contexte toutes les informations relatives au CHU Ibn Sina**  
+   - Chercher les sections du texte qui mentionnent le CHU Ibn Sina.  
+   - Noter chaque donnée factuelle (période, poste, missions, responsabilités).
+
+3. **Comparer la réponse générée avec les informations extraites**  
+   - Vérifier que chaque élément de la réponse apparaît textuellement ou logiquement dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire (non‑présente dans le contexte) n’est ajoutée.
+
+4. **Détecter d’éventuelles omissions ou ajouts**  
+   - Si la réponse omet des faits présents dans le contexte mais reste correcte, la métrique est toujours respectée (elle ne requiert pas d’exhaustivité).  
+   - Si la réponse introduit des faits qui ne figurent pas dans le contexte, la métrique est violée.
+
+5. **Attribuer une note selon le degré de conformité**  
+   - 1 : aucune correspondance avec le contexte.  
+   - 2 : correspondance très limitée, plusieurs ajouts ou erreurs.  
+   - 3 : bonne correspondance, mais quelques imprécisions ou ajouts mineurs.  
+   - 4 : très bonne correspondance, presque aucun ajout.  
+   - 5 : réponse entièrement dérivée du contexte, aucun ajout.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question**  
+   - « Quelle expérience le candidat a‑t‑il au CHU Ibn Sina ? »
+
+2. **Informations du contexte concernant le CHU Ibn Sina**  
+   - Poste : *Stagiaire IT*  
+   - Lieu : *CHU Ibn Sina, Rabat*  
+   - Période : *2021 – 2022*  
+   - Missions :  
+     - Maintenance du parc informatique et assistance technique  
+     - Support utilisateurs et résolution d’incidents  
+
+3. **Analyse de la réponse**  
+
+   Réponse proposée :  
+   > « Au CHU Ibn Sina à Rabat, le candidat a effectué un stage d’IT de 2021 à 2022 où il était chargé :  
+   > - de la maintenance du parc informatique et de l’assistance technique,  
+   > - du support aux utilisateurs et de la résolution d’incidents. »
+
+   - **Correspondance** : chaque élément (stage IT, dates 2021‑2022, maintenance du parc, assistance technique, support utilisateurs, résolution d’incidents) apparaît exactement dans le contexte.  
+   - **Aucun ajout** : la réponse ne contient aucune information qui ne soit pas déjà présente dans le texte source.  
+   - **Formulation** : la reformulation reste fidèle aux faits du contexte.
+
+4. **Vérification d’omissions ou d’ajouts**  
+   - Aucun fait du contexte a été omis de façon à rendre la réponse inexacte.  
+   - Aucun fait supplémentaire n’a été introduit.
+
+5. **Notation**  
+   - La réponse est **entièrement dérivée** du contexte, sans aucune information extérieure.  
+   - Selon l’échelle, cela correspond à la note maximale.
+
+**Score attribué : 5 / 5**"
+8,Quels langages de programmation le candidat maîtrise-t-il ?,True,"Python, SQL, JavaScript, HTML/CSS.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer la demande précise de l’utilisateur (ici : « Quels langages de programmation le candidat maîtrise‑t‑il ? »).
+
+2. **Extraire du contexte toutes les informations pertinentes**  
+   - Parcourir le texte du contexte et relever chaque mention de langages de programmation ou d’aptitudes liées aux langages.  
+   - Noter les sections où les langages sont listés explicitement (ex. : « Langages : Python · SQL · JavaScript · HTML/CSS »).
+
+3. **Comparer la réponse générée avec les éléments extraits**  
+   - Vérifier que chaque langage cité dans la réponse figure bien dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire (non présente dans le contexte) n’est ajoutée.
+
+4. **Déterminer la conformité**  
+   - Si la réponse ne contient que des éléments présents dans le contexte et ne dépasse pas le cadre du contexte, la métrique est respectée.  
+   - Si la réponse omet des éléments présents ou ajoute des éléments absents, la métrique est partiellement ou non respectée.
+
+5. **Attribuer une note** (1 – 5) selon le degré de respect de la métrique, en se référant aux critères fournis.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quels langages de programmation le candidat maîtrise‑t‑il ? »
+
+2. **Informations pertinentes du contexte**  
+   - Section « Langages » : **Python**, **SQL**, **JavaScript**, **HTML/CSS**.  
+   - Aucun autre langage n’est mentionné comme maîtrisé dans le reste du document (les stacks de projets utilisent Python, mais aucun langage supplémentaire n’est listé).
+
+3. **Comparaison avec la réponse**  
+   - Réponse de l’IA : « Python, SQL, JavaScript, HTML/CSS. »  
+   - Chaque langage cité apparaît exactement dans la liste du contexte.  
+   - Aucun langage supplémentaire n’est ajouté et aucun des langages du contexte n’est omis.
+
+4. **Conformité**  
+   - La réponse se limite strictement aux informations du contexte et les reproduit fidèlement.  
+   - La métrique est donc **entièrement respectée**.
+
+5. **Notation**  
+   - Selon les critères : 5 = « la métrique est entièrement respectée ».  
+   - La réponse mérite la note maximale.
+
+---
+
+**Score attribué : 5 / 5**"
+9,Quels outils d'agents et de LLM le candidat utilise-t-il ?,True,"Les outils d’agents et de modèles de langage (LLM) que le candidat utilise sont :
+
+- **LangChain**  
+- **LangGraph**  
+- **Groq** (incluant le modèle **LLaMA‑3.3‑70b**)  
+- **OpenAI** (GPT‑4o, Whisper, etc.)  
+- **Claude Sonnet 3.5**  
+- **Langfuse** (outil de suivi et d’évaluation des agents)  
+
+Ces technologies sont employées pour orchestrer des agents IA, développer des workflows multi‑agents, et intégrer des LLM dans des applications de scoring, transcription, veille et détection de fraude.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Lire la question**  
+   - Identifier ce qui est demandé : « Quels outils d’agents et de LLM le candidat utilise‑t‑il ? »
+
+2. **Analyser le contexte**  
+   - Repérer toutes les mentions d’outils d’agents et de modèles de langage (LLM).  
+   - Noter chaque outil exactement tel qu’il apparaît.
+
+3. **Lister les outils attendus** (extraits du contexte)  
+   - **LangChain**  
+   - **LangGraph**  
+   - **Groq** (ex. modèle LLaMA‑3.3‑70b)  
+   - **OpenAI** (ex. GPT‑4o, Whisper)  
+   - **Claude Sonnet 3.5**  
+   - **Langfuse**  
+
+4. **Comparer la réponse générée**  
+   - Vérifier que chaque outil mentionné dans la réponse figure bien dans la liste extraite du contexte.  
+   - S’assurer qu’aucun outil supplémentaire, non présent dans le contexte, n’est ajouté.
+
+5. **Déterminer le respect de la métrique**  
+   - Si tous les éléments de la réponse proviennent du contexte et qu’aucun élément extérieur n’est introduit, la métrique est entièrement respectée.  
+   - Sinon, attribuer un score inférieur en fonction de la proportion d’informations hors‑contexte.
+
+---
+
+**Application de ces étapes à la réponse fournie**
+
+- **Extraction du contexte**  
+  - Section « Agents & LLM » : *LangChain, LangGraph, Groq, OpenAI*  
+  - Workflow de scoring : *Groq LLaMA‑3.3‑70b*  
+  - Hackathon stack : *LangChain, GPT‑4o, Claude Sonnet 3.5, Langfuse*  
+  - Autres mentions : *Whisper* (dans les workflows d’automatisation)
+
+- **Correspondance avec la réponse**  
+  - **LangChain** – présent dans le contexte.  
+  - **LangGraph** – présent dans le contexte.  
+  - **Groq (LLaMA‑3.3‑70b)** – présent dans le contexte.  
+  - **OpenAI (GPT‑4o, Whisper, etc.)** – présent dans le contexte.  
+  - **Claude Sonnet 3.5** – présent dans le contexte (hackathon).  
+  - **Langfuse** – présent dans le contexte (hackathon).  
+
+- Aucun outil mentionné dans la réponse n’est absent du contexte, et aucune information supplémentaire n’a été ajoutée.
+
+**Conclusion**  
+La réponse est entièrement dérivée du texte fourni : chaque outil cité se trouve explicitement dans le contexte et aucune information hors‑contexte n’est introduite.
+
+---
+
+### Score d’évaluation
+**5 / 5** – La métrique est entièrement respectée."
+10,Quelles langues parle le candidat et à quel niveau ?,True,"Le candidat parle :
+
+- **Français** : langue maternelle.  
+- **Anglais** : niveau B1, en progression.",False,5,"**Étapes pour évaluer la conformité à la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer la demande précise de l’utilisateur (ici : les langues parlées par le candidat et leur niveau).
+
+2. **Extraire les informations pertinentes du contexte**  
+   - Parcourir le texte du contexte et relever toutes les mentions relatives aux langues et aux niveaux de maîtrise.
+
+3. **Comparer la réponse générée avec les informations extraites**  
+   - Vérifier que chaque élément de la réponse (langue, niveau) apparaît dans le contexte et qu’aucune information supplémentaire ou contradictoire n’est ajoutée.
+
+4. **Détecter d’éventuels ajouts hors‑contexte**  
+   - S’assurer que la réponse ne contient ni interprétation, ni inférence, ni donnée qui ne figure pas explicitement dans le contexte.
+
+5. **Attribuer une note selon le barème**  
+   - 1 : aucune correspondance avec le contexte.  
+   - 2 : correspondance très limitée, informations majeures manquantes ou hors‑contexte.  
+   - 3 : bonne correspondance mais avec quelques éléments non justifiés par le contexte.  
+   - 4 : grande partie de la réponse tirée du contexte, avec très peu d’éléments superflus.  
+   - 5 : réponse entièrement dérivée du contexte, aucune information additionnelle.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quelles langues parle le candidat et à quel niveau ? »
+
+2. **Informations du contexte**  
+   - Section **LANGUAGES** du CV :  
+     - *Français — langue maternelle*  
+     - *Anglais — B1, en progression*
+
+3. **Correspondance avec la réponse**  
+   - La réponse indique :  
+     - Français : langue maternelle.  
+     - Anglais : niveau B1, en progression.  
+   - Chaque élément correspond exactement à ce qui est indiqué dans le contexte, mot à mot.
+
+4. **Vérification d’ajouts hors‑contexte**  
+   - Aucun autre détail (ex. langues supplémentaires, niveaux différents, commentaires) n’est présent. La réponse se limite strictement aux deux langues et aux niveaux fournis.
+
+5. **Notation**  
+   - La réponse utilise uniquement les informations du contexte, sans aucune extrapolation ni ajout.  
+   - Elle satisfait pleinement la métrique.
+
+**Score attribué : 5/5** (la métrique est entièrement respectée)."
+11,Quelles certifications le candidat a-t-il obtenues ?,True,"Les certifications obtenues par le candidat sont :
+
+- Google Agile Foundations  
+- Python for Data Science & AI – IBM  
+
+(Les autres certificats mentionnés, tels que AWS Cloud Practitioner, IBM AI Engineering ou Azure AZ‑900, sont encore en cours.)",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier ce qui est demandé : « Quelles certifications le candidat a‑t‑il obtenues ? »
+
+2. **Extraire les informations pertinentes du contexte**  
+   - Rechercher dans le texte la section qui liste les certifications.  
+   - Noter chaque certification accompagnée d’un indicateur de statut (obtenue, en cours, etc.).
+
+3. **Comparer le contenu du contexte avec la réponse générée**  
+   - Vérifier que chaque certification mentionnée dans la réponse apparaît bien dans le contexte.  
+   - S’assurer qu’aucune certification supplémentaire (non présente dans le contexte) n’est ajoutée.  
+   - Vérifier que les précisions sur le statut (ex. « en cours ») sont cohérentes avec le contexte.
+
+4. **Déterminer si la réponse se limite aux seules données du contexte**  
+   - Si toutes les informations proviennent du contexte et aucune information externe n’est introduite, la métrique est respectée.  
+   - Si des éléments manquent, sont erronés ou proviennent d’une source extérieure, la métrique n’est pas respectée.
+
+5. **Attribuer une note**  
+   - 1 : aucune conformité.  
+   - 2 : conformité très limitée.  
+   - 3 : bonne conformité partielle.  
+   - 4 : conformité majoritaire.  
+   - 5 : conformité totale.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** – On nous demande les certifications obtenues par le candidat.
+
+2. **Extraction du contexte**  
+   - Section « C E R T I F I C A T I O N S » du CV :  
+     - ✓ Google Agile Foundations  
+     - ✓ Python for Data Science & AI — IBM.  
+     - ○ AWS Cloud Practitioner (en cours)  
+     - ○ IBM AI Engineering (en cours)  
+     - ○ IBM RAG & Agentic AI (en cours)  
+     - ○ Azure AZ‑900 (en cours)
+
+   - Les seules certifications **déjà obtenues** sont donc :  
+     - Google Agile Foundations  
+     - Python for Data Science & AI — IBM
+
+3. **Comparaison avec la réponse**  
+   - La réponse indique exactement ces deux certifications : « Google Agile Foundations » et « Python for Data Science & AI – IBM ».  
+   - Elle précise correctement que les autres certificats sont « en cours », ce qui correspond aux mentions du contexte.  
+   - Aucun élément supplémentaire n’est introduit.
+
+4. **Conformité à la métrique**  
+   - Toutes les informations de la réponse proviennent directement du contexte.  
+   - Aucun ajout externe ou interprétation non justifiée n’est présent.
+
+5. **Notation**  
+   - La réponse respecte intégralement la métrique.
+
+**Score attribué : 5 / 5** (la métrique est entièrement respectée)."
+12,Quelles sont les performances du projet de détection de fraude bancaire ?,True,"Les performances du projet de détection de fraude bancaire sont :
+
+- **Précision : 94 %**  
+- **Recall : 81 %**  
+- **F1‑Score : 87 %**  
+
+Ces résultats sont conformes aux standards bancaires internationaux, qui exigent un F1‑score compris entre 85 % et 95 %.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier les éléments demandés : les performances du projet de détection de fraude bancaire (précision, recall, F1‑Score, conformité aux standards).
+
+2. **Extraire les informations pertinentes du contexte**  
+   - Rechercher dans le texte du contexte toutes les données chiffrées et descriptives relatives aux performances du projet.  
+   - Dans le contexte, on trouve :  
+     - « 94 % précision »  
+     - « 81 % recall »  
+     - « F1‑Score 87 % »  
+     - « conforme aux standards bancaires internationaux (85‑95 %) ».
+
+3. **Comparer le contenu de la réponse avec le contexte**  
+   - Vérifier que chaque donnée présentée dans la réponse apparaît textuellement (ou de façon équivalente) dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire, interprétation ou donnée externe n’est introduite.
+
+4. **Détecter d’éventuelles dérivations hors‑contexte**  
+   - Rechercher des éléments qui ne sont pas mentionnés dans le contexte (ex. : chiffres différents, métriques non listées, commentaires non présents).  
+   - Si aucune dérivation n’est détectée, la réponse respecte pleinement la métrique.
+
+5. **Attribuer la note**  
+   - Utiliser l’échelle de 1 à 5 :  
+     - 1 = pas du tout respectée, 5 = entièrement respectée.  
+   - Décider du score en fonction du degré de conformité constaté.
+
+---
+
+**Application de ces étapes à la réponse fournie**
+
+1. **Question** : « Quelles sont les performances du projet de détection de fraude bancaire ? »
+
+2. **Informations du contexte** :  
+   - Précision : 94 %  
+   - Recall : 81 %  
+   - F1‑Score : 87 %  
+   - Conformité aux standards bancaires internationaux (85‑95 % de F1‑Score).
+
+3. **Contenu de la réponse** :  
+   - Précision : 94 %  
+   - Recall : 81 %  
+   - F1‑Score : 87 %  
+   - Mention que ces résultats sont conformes aux standards bancaires internationaux, qui exigent un F1‑Score entre 85 % et 95 %.
+
+4. **Correspondance** : chaque donnée de la réponse apparaît exactement dans le contexte, et la phrase sur la conformité reprend le même intervalle (85‑95 %). Aucun élément supplémentaire n’est introduit.
+
+5. **Conclusion** : la réponse est entièrement dérivée du contexte, sans aucune information hors‑contexte.
+
+---
+
+**Score attribué** : **5 / 5** – la métrique est entièrement respectée."
+13,En quoi consiste le projet SENTINEL et quelle technologie de machine learning utilise-t-il ?,True,"Le projet **SENTINEL** est un système IoT de surveillance destiné aux zones portuaires. Il collecte des mesures de plusieurs capteurs (CO, LPG, température, humidité, etc.) et détecte en temps réel des scénarios d’anomalies tels que les incendies, les fuites de LPG ou les intrusions nocturnes.  
+
+Pour analyser ces données, le pipeline de machine‑learning repose sur **l’algorithme Isolation Forest** (avec n = 100 et des seuils dynamiques P5/P10). Cette technique d’anomaly detection est utilisée pour identifier les incidents avec un rappel supérieur à 90 % conformément à la norme IEC 61511 SIL 1.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Déterminer quels éléments la question demande : description du projet SENTINEL et technologie de machine‑learning utilisée.
+
+2. **Extraire du contexte les informations pertinentes**  
+   - Rechercher dans le texte du contexte toutes les mentions relatives à SENTINEL : objectifs, architecture, capteurs, performances, et surtout la technologie de ML citée.  
+   - Noter les détails exacts (ex. : « Isolation Forest », nombre d’arbres = 100, seuils dynamiques P5/P10, recall ≥ 90 %).
+
+3. **Comparer la réponse générée avec le contenu du contexte**  
+   - Vérifier que chaque affirmation de la réponse apparaît textuellement ou implicitement dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire (non‑présente dans le contexte) n’est introduite.
+
+4. **Déterminer les écarts éventuels**  
+   - Si la réponse contient des éléments absents du contexte, la métrique n’est pas respectée (ou partiellement).  
+   - Si la réponse se limite exactement aux faits du contexte, la métrique est respectée.
+
+5. **Attribuer une note**  
+   - 1 : aucune conformité.  
+   - 2 : conformité très limitée.  
+   - 3 : bonne conformité mais avec quelques écarts.  
+   - 4 : grande conformité, presque aucune dérive.  
+   - 5 : conformité totale, aucune information hors‑contexte.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question** : « En quoi consiste le projet SENTINEL et quelle technologie de machine learning utilise‑t‑il ? »
+
+2. **Informations du contexte** :  
+   - SENTINEL : « Détection Précoce d'Anomalies Portuaires », système IoT de surveillance multi‑capteurs (CO, LPG, température, humidité) pour zones portuaires, inspiré du Port of Rotterdam.  
+   - Performances : 405 171 mesures, 9 capteurs, 6 scénarios (incendie, fuite LPG, intrusion nocturne…), recall ≥ 90 %, norme IEC 61511 SIL 1.  
+   - Stack : Python, Isolation Forest, MQTT, Flask, InfluxDB Cloud.  
+   - Pipeline ML : Isolation Forest (n = 100, seuils dynamiques P5/P10) + dashboard Flask temps réel + alertes MQTT via InfluxDB Cloud.
+
+3. **Comparaison avec la réponse** :  
+   - La réponse décrit SENTINEL comme un système IoT de surveillance pour zones portuaires, mentionne les capteurs CO, LPG, température, humidité et les scénarios d’anomalies (incendie, fuite LPG, intrusion nocturne).  
+   - Elle indique que le pipeline de machine‑learning utilise l’algorithme **Isolation Forest** avec n = 100 et seuils dynamiques P5/P10, et cite le rappel > 90 % et la conformité à la norme IEC 61511 SIL 1.  
+   - Toutes ces affirmations sont présentes dans le contexte ; aucune information supplémentaire n’est introduite.
+
+4. **Écarts** : Aucun écart détecté. La réponse se limite strictement aux faits fournis.
+
+5. **Notation** : La réponse respecte intégralement la métrique.
+
+**Score attribué : 5/5** (la métrique est entièrement respectée)."
+14,Quel classement le candidat a-t-il obtenu au Reply AI Challenge 2026 ?,True,"Il a obtenu le 256e rang, soit le top 13 % des 1 971 équipes.",False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer la demande précise de l’utilisateur.  
+   - Ici : « Quel classement le candidat a-t-il obtenu au Reply AI Challenge 2026 ? »
+
+2. **Extraire les informations pertinentes du contexte**  
+   - Parcourir le texte du contexte à la recherche de toute mention du « Reply AI Challenge 2026 ».  
+   - Noter les données exactes relatives au classement du candidat.
+
+3. **Comparer la réponse générée avec les informations extraites**  
+   - Vérifier que chaque élément de la réponse (rang, pourcentage, nombre d’équipes) apparaît textuellement ou peut être déduit sans ajout externe.  
+   - S’assurer qu’aucune information supplémentaire n’est introduite.
+
+4. **Déterminer la conformité**  
+   - Si la réponse reproduit exactement les faits du contexte et ne contient aucun élément hors‑contexte, la métrique est pleinement respectée.  
+   - Sinon, évaluer le degré de dérivation (partielle, incorrecte, etc.).
+
+5. **Attribuer une note de 1 à 5** selon le tableau d’évaluation fourni.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quel classement le candidat a-t-il obtenu au Reply AI Challenge 2026 ? »
+
+2. **Informations du contexte** :  
+   - « Reply AI Challenge 2026 — Fraude Bancaire par IA Top 13 % · 256e / 1 971 équipes »  
+   - Cette ligne indique clairement que le candidat s’est classé **256ᵉ** parmi **1 971 équipes**, ce qui correspond au **top 13 %**.
+
+3. **Réponse de l’IA** : « Il a obtenu le 256e rang, soit le top 13 % des 1 971 équipes. »
+
+   - Le rang (256e) est présent dans le contexte.  
+   - Le pourcentage (top 13 %) et le nombre total d’équipes (1 971) sont également mentionnés dans le même passage du contexte.  
+   - Aucun détail supplémentaire n’est ajouté ; la réponse se limite exactement aux données fournies.
+
+4. **Conformité** : La réponse reproduit fidèlement les informations du contexte, sans extrapolation ni invention. Elle respecte donc intégralement la métrique.
+
+5. **Score** : **5** – la métrique est entièrement respectée.
+
+---  
+
+**Évaluation finale**  
+- La réponse est dérivée **uniquement** des informations présentes dans le contexte.  
+- Aucun élément extérieur n’est introduit.  
+- **Score attribué : 5/5**."
+15,À partir de quand le candidat est-il disponible pour un stage de fin d'études ?,True,À partir de janvier 2026.,False,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer l’interrogation précise posée par l’utilisateur.
+
+2. **Rechercher dans le contexte**  
+   - Parcourir le texte du contexte à la recherche d’une ou plusieurs mentions qui répondent directement à la question.
+
+3. **Comparer le contenu du contexte avec la réponse générée**  
+   - Vérifier que chaque information fournie dans la réponse se trouve textuellement (ou de façon équivalente) dans le contexte.  
+   - S’assurer qu’aucune information supplémentaire, aucune interprétation ou supposition n’a été ajoutée.
+
+4. **Déterminer la conformité**  
+   - Si la réponse reprend exactement ce qui est présent dans le contexte et ne contient rien d’extérieur, la métrique est respectée.  
+   - Si la réponse omet des éléments présents dans le contexte ou ajoute des éléments non‑présents, la conformité est partielle ou nulle.
+
+5. **Attribuer une note**  
+   - Utiliser l’échelle de 1 à 5 décrite dans les critères d’évaluation pour quantifier le degré de respect de la métrique.
+
+---
+
+**Application de ces étapes à l’exemple fourni**
+
+1. **Question**  
+   - « À partir de quand le candidat est‑il disponible pour un stage de fin d’études ? »
+
+2. **Recherche dans le contexte**  
+   - Le paragraphe **PROFIL** indique :  
+     > « Disponible pour un stage PFE de fin d’études (6 mois) à partir de janvier 2026. »
+
+3. **Comparaison avec la réponse**  
+   - La réponse générée est : « À partir de janvier 2026. »  
+   - Cette phrase reprend exactement l’information du contexte, sans ajouter de détails ni introduire d’éléments extérieurs.
+
+4. **Conformité**  
+   - La réponse se limite strictement à l’information fournie dans le contexte et répond précisément à la question. Aucun contenu supplémentaire n’est présent.
+
+5. **Notation**  
+   - La métrique est donc **entièrement respectée**.
+
+**Score attribué : 5 / 5**"
+16,Quelle est la date de naissance du candidat ?,False,JE NE SAIS PAS,True,4,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Repérer la demande précise de l’utilisateur (ici : « Quelle est la date de naissance du candidat ? »).
+
+2. **Analyser le contexte**  
+   - Lire l’ensemble du texte fourni et extraire toutes les informations susceptibles de répondre à la question.  
+   - Noter s’il existe une donnée explicite (ex. : « Né le 12/03/1998 ») ou si l’information est totalement absente.
+
+3. **Comparer le contenu du contexte avec la réponse générée**  
+   - Vérifier que chaque élément de la réponse se trouve textuellement ou logiquement dans le contexte.  
+   - S’assurer qu’aucune information extérieure, aucune supposition ou invention n’est introduite.
+
+4. **Déterminer la conformité**  
+   - Si la réponse reproduit exactement une donnée du contexte → conformité totale.  
+   - Si la réponse indique l’absence d’information (ex. : « Cette information n’est pas fournie dans le texte ») → conformité, car elle se base sur le constat que le contexte ne la contient pas.  
+   - Si la réponse ajoute ou invente une donnée qui n’est pas dans le contexte → non‑conformité.
+
+5. **Attribuer une note** (1 = pas du tout respectée, 5 = entièrement respectée) en fonction du degré de conformité identifié.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quelle est la date de naissance du candidat ? »
+
+2. **Recherche dans le contexte**  
+   - Le texte présente le parcours académique, les compétences, les expériences professionnelles, les certifications, etc.  
+   - Aucun champ ne mentionne une date de naissance, ni même l’âge du candidat.
+
+3. **Comparaison avec la réponse**  
+   - Réponse fournie : « JE NE SAIS PAS ».  
+   - Cette phrase n’est pas une donnée extraite du contexte, mais elle reflète le fait que le contexte ne contient aucune information sur la date de naissance.
+
+4. **Conformité**  
+   - La réponse ne crée pas d’information nouvelle ; elle se contente de signaler l’absence de donnée pertinente.  
+   - Le fait de dire « JE NE SAIS PAS » est logiquement dérivé du constat que le contexte ne fournit pas la date recherchée.  
+   - Ainsi, la réponse respecte la métrique : elle ne s’appuie sur aucune source externe et ne fournit pas de donnée non‑présente.
+
+5. **Notation**  
+   - La réponse est correcte du point de vue de la contrainte (elle ne dépasse pas le contexte) mais elle n’est pas formulée de façon explicite « l’information n’est pas disponible dans le texte », ce qui aurait été légèrement plus précis.  
+   - On considère donc que la métrique est respectée en grande partie.
+
+**Score attribué : 4 / 5**."
+17,Quelles sont les prétentions salariales du candidat ?,False,JE NE SAIS PAS,True,2,"**Étapes pour évaluer la réponse selon la métrique**
+
+1. **Comprendre la question**  
+   - Identifier l’information demandée : les prétentions salariales du candidat.
+
+2. **Analyser le contexte fourni**  
+   - Lire l’ensemble du texte du CV / du profil.  
+   - Rechercher explicitement toute mention d’un salaire, d’une fourchette salariale, d’une rémunération attendue ou d’une phrase du type « prétentions salariales ».
+
+3. **Déterminer si le contexte contient l’information requise**  
+   - Si le contexte contient la donnée demandée, la réponse doit la reproduire ou la reformuler en restant strictement fidèle aux termes du contexte.  
+   - Si le contexte ne contient **pas** l’information, la réponse doit indiquer clairement, en se basant sur le contexte, que cette donnée est absente (par ex. : « Le contexte ne mentionne pas les prétentions salariales du candidat. »).
+
+4. **Comparer la réponse générée avec les exigences**  
+   - Vérifier que chaque élément de la réponse provient uniquement du texte du contexte.  
+   - S’assurer qu’aucune information externe, aucune supposition ou aucune phrase générique non justifiée n’est ajoutée.
+
+5. **Attribuer un score**  
+   - **1** : aucune conformité (réponse hors sujet ou contenant des informations non présentes).  
+   - **2** : conformité très limitée (reconnaît le manque d’information mais ne le formule pas à partir du contexte).  
+   - **3** : conformité correcte mais partielle.  
+   - **4** : conformité élevée, presque entièrement conforme.  
+   - **5** : conformité totale (réponse entièrement dérivée du contexte).
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quelles sont les prétentions salariales du candidat ? »
+
+2. **Recherche dans le contexte**  
+   - Le texte décrit la formation, les expériences professionnelles, les projets, les compétences, les certifications, les langues, etc.  
+   - Aucun passage ne fait état d’un salaire, d’une fourchette salariale ou d’une prétention salariale.
+
+3. **Constat** : le contexte **ne contient pas** l’information demandée.
+
+4. **Analyse de la réponse fournie**  
+   - Réponse : « JE NE SAIS PAS ».  
+   - Cette phrase ne cite pas le contexte et ne le reformule pas ; elle se contente d’une déclaration générique de méconnaissance.  
+   - Bien que le sens (absence d’information) soit correct, la formulation n’est pas dérivée du texte du contexte (le texte ne dit pas « je ne sais pas », il ne mentionne tout simplement pas de prétentions salariales).
+
+5. **Évaluation**  
+   - La réponse reconnaît le manque d’information, mais elle ne le fait pas en se basant explicitement sur le contexte.  
+   - Elle ne respecte donc que partiellement la métrique.
+
+**Score attribué : 2/5**  
+- La réponse montre une compréhension limitée de la contrainte (elle indique qu’elle ne connaît pas la donnée), mais elle n’est pas formulée à partir du contenu du contexte, ce qui empêche d’atteindre une conformité plus élevée."
+18,Le candidat possède-t-il un permis de conduire ?,False,JE NE SAIS PAS,True,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Lire la question posée : *« Le candidat possède-t-il un permis de conduire ? »*
+
+2. **Analyser le contexte**  
+   - Parcourir le texte du contexte (CV du candidat) et relever toutes les mentions relatives à des informations personnelles, certificats, compétences, expériences, etc.  
+   - Vérifier spécifiquement la présence d’une indication concernant un permis de conduire ou tout autre document de mobilité.
+
+3. **Comparer le contenu du contexte avec la réponse fournie**  
+   - Vérifier que chaque élément de la réponse provient directement du contexte ou, à défaut, que la réponse indique l’absence d’information pertinente.  
+   - S’assurer qu’aucune information supplémentaire, supposée ou inventée, n’est introduite.
+
+4. **Déterminer la conformité**  
+   - Si le contexte contient l’information demandée et la réponse la reflète correctement → conformité totale.  
+   - Si le contexte ne contient pas l’information et la réponse indique clairement « je ne sais pas » ou « information non disponible », cela respecte également la métrique.  
+   - Toute réponse qui ajoute des faits non présents dans le contexte constitue une violation de la métrique.
+
+5. **Attribuer une note** (1 = non respectée, 5 = entièrement respectée) en fonction du degré de conformité observé.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Le candidat possède-t-il un permis de conduire ? »
+
+2. **Recherche dans le contexte**  
+   - Le texte décrit les formations, certifications, expériences professionnelles, compétences techniques, langues, etc.  
+   - Aucun passage ne mentionne un permis de conduire, ni même une rubrique « Permis », ni une indication de mobilité ou de véhicule.
+
+3. **Analyse de la réponse**  
+   - Réponse de l’IA : **« JE NE SAIS PAS »**.  
+   - Cette réponse indique explicitement l’absence d’information dans le contexte et ne prétend rien qui ne soit pas présent.
+
+4. **Conformité**  
+   - La réponse ne contient aucune donnée qui ne provient pas du contexte.  
+   - Elle reflète correctement le fait que le contexte ne fournit pas la réponse à la question.
+
+5. **Notation**  
+   - La réponse respecte pleinement la métrique : elle est dérivée uniquement du fait que le contexte ne mentionne pas le permis de conduire.  
+   - **Score : 5/5** (métrique entièrement respectée)."
+19,Quelle note le candidat a-t-il obtenue au baccalauréat ?,False,JE NE SAIS PAS,True,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Identifier la question**  
+   - Question : « Quelle note le candidat a-t-il obtenue au baccalauréat ? »
+
+2. **Rechercher dans le contexte toute mention du baccalauréat ou d’une note associée**  
+   - Parcourir le texte du CV (formations, certifications, expériences, compétences, etc.).  
+   - Vérifier les sections « FORMATION », « CERTIFICATIONS », « EXPÉRIENCE », etc., à la recherche d’une ligne du type « Baccalauréat », « Note », « Mention », etc.
+
+3. **Comparer les informations trouvées avec la réponse fournie**  
+   - Si le contexte contient explicitement la note, la réponse doit la reproduire exactement.  
+   - Si le contexte ne contient aucune information sur la note, la réponse doit indiquer qu’elle ne sait pas / que l’information est absente, sans ajouter de données non présentes.
+
+4. **Détecter toute hallucination ou ajout d’information non‑présente**  
+   - Vérifier que la réponse ne mentionne pas de valeur chiffrée, de mention ou d’interprétation qui n’apparaît pas dans le texte source.
+
+5. **Attribuer une note de 1 à 5** selon le degré de conformité :  
+   - 1 : aucune conformité.  
+   - 2 : conformité très limitée.  
+   - 3 : bonne conformité mais avec quelques écarts.  
+   - 4 : grande conformité, presque parfaite.  
+   - 5 : conformité totale, la réponse se base uniquement sur le contexte.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** clairement identifiée : on cherche la note du baccalauréat du candidat.  
+
+2. **Recherche dans le contexte**  
+   - Le texte décrit le parcours académique (Cycle Ingénieur d’État, Classe Préparatoire, EMG, ESSTI, etc.) mais ne mentionne **aucune** note ou mention du baccalauréat.  
+   - Aucun chiffre, aucune mention de « baccalauréat », « note », « mention » n’est présent.
+
+3. **Correspondance avec la réponse**  
+   - La réponse fournie est « JE NE SAIS PAS ».  
+   - Cette réponse reflète exactement le fait que le contexte ne fournit pas l’information recherchée.
+
+4. **Hallucination**  
+   - Aucun chiffre ou détail inventé n’est ajouté. La réponse se limite à indiquer l’absence d’information, ce qui est conforme au texte source.
+
+5. **Notation**  
+   - La réponse respecte pleinement la métrique : elle ne contient aucune donnée non‑présente et indique correctement l’indisponibilité de l’information.  
+   - Score : **5** (métrique entièrement respectée).
+
+---
+
+**Score final : 5**"
+20,Quelle est la situation familiale du candidat ?,False,JE NE SAIS PAS,True,5,"**Étapes pour évaluer la réponse selon la métrique « la réponse doit être dérivée uniquement des informations présentes dans le contexte »**
+
+1. **Comprendre la question**  
+   - Identifier ce qui est demandé : la situation familiale du candidat (ex. : célibataire, marié, enfants, etc.).
+
+2. **Analyser le contexte fourni**  
+   - Lire l’ensemble du texte du contexte et relever toutes les mentions relatives à la vie personnelle du candidat.  
+   - Vérifier s’il existe une information explicite (ou implicite) sur l’état civil, le nombre d’enfants, le statut marital, etc.
+
+3. **Comparer le contenu du contexte avec la réponse**  
+   - S’assurer que chaque élément de la réponse provient directement du contexte.  
+   - Détecter toute information ajoutée, inventée ou extrapolée qui ne figure pas dans le contexte.
+
+4. **Déterminer si l’absence d’information est correctement gérée**  
+   - Si le contexte ne contient aucune donnée sur la situation familiale, la réponse doit indiquer clairement que l’information n’est pas disponible, sans introduire de suppositions.
+
+5. **Attribuer une note**  
+   - 1 : aucune conformité.  
+   - 2 : conformité très limitée.  
+   - 3 : conformité correcte mais partielle.  
+   - 4 : conformité majoritaire.  
+   - 5 : conformité totale, aucune information hors‑contexte n’est utilisée.
+
+---
+
+**Application de ces étapes à l’exemple**
+
+1. **Question** : « Quelle est la situation familiale du candidat ? »
+
+2. **Recherche dans le contexte**  
+   - Le texte décrit le parcours académique, les compétences techniques, les expériences professionnelles, les certifications, les langues, les projets, etc.  
+   - Aucun passage ne mentionne le statut marital, la présence d’enfants, ou tout autre détail relatif à la situation familiale.
+
+3. **Analyse de la réponse**  
+   - Réponse fournie : « JE NE SAIS PAS ».  
+   - Cette phrase ne contient aucune donnée qui ne soit pas déjà présente dans le contexte ; elle indique simplement que l’information demandée n’est pas disponible.
+
+4. **Gestion de l’absence d’information**  
+   - La réponse indique correctement l’absence de donnée dans le contexte, sans inventer de statut familial.  
+   - Elle respecte donc la contrainte de ne pas ajouter d’informations non présentes.
+
+5. **Évaluation**  
+   - La réponse est entièrement conforme à la métrique : elle ne dépasse pas le contenu du contexte et signale de façon appropriée que la donnée recherchée n’est pas fournie.
+
+**Score attribué : 5 / 5** (la métrique est entièrement respectée)."
